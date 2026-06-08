@@ -1,0 +1,24 @@
+{
+  "hero-2": {
+    "src": "assets/img/hero-2.jpg",
+    "title": "HTC One (M8) low light sample",
+    "creator": "Janitors",
+    "creator_url": "https://www.flickr.com/photos/65265630@N03",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/65265630@N03/13411244475",
+    "source": "flickr"
+  },
+  "hero-3": {
+    "src": "assets/img/hero-3.jpg",
+    "title": "Interior Pool Deck Resurfacing - Graniflex - 2 years old",
+    "creator": "Decorative Concrete Kingdom",
+    "creator_url": "https://www.flickr.com/photos/38041294@N05",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/38041294@N05/17165861674",
+    "source": "flickr"
+  }
+}

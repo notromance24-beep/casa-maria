@@ -1,0 +1,38 @@
+# GitHub Pages configuration
+# Disables Jekyll processing of static assets
+
+theme: null
+encoding: utf-8
+
+# Asset cache strategy
+expire_caches_in: 3600
+
+# Markdown processor (won't run on static files)
+markdown: kramdown
+
+# Collections and post defaults
+collections:
+  pages:
+    output: true
+    permalink: /:path/
+
+# Headers for static assets (cache busting with ?v=YYYYMMDD)
+headers:
+  - path: "assets/**"
+    headers:
+      Cache-Control: public, max-age=31536000, immutable
+  - path: "lib/**"
+    headers:
+      Cache-Control: public, max-age=31536000, immutable
+  - path: "*.html"
+    headers:
+      Cache-Control: public, max-age=3600
+
+# Prevent Jekyll from processing these files
+exclude:
+  - .gitignore
+  - README.md
+  - LICENSE
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
